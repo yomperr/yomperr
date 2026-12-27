@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**yomperr/yomperr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    ｉｇｎｓ：                                               
+                        ｙｏｍｐｅｒ
+                        ｙｏｍ
+                        ｙｏｐｍｅｒ
+                        ｌｌａｍａｓｇｏｌｄ
+                        ｙｏｍｌｅｔｔｅ
+                        
+    ｐｒｏｎｏｕｎｓ： ｈｅ／ｈｉｍ ／ ａｎｙ ｉ ｄｏｎｔ ｍｉｎｄ！！！
+<img width="2048" height="2048" alt="yomyomyomyomyomnotniko" src="https://github.com/user-attachments/assets/a09b2adb-695e-4fc4-a9c0-7e7b29e9eaf4" /> 
+＠ｓｔｏｒｍｚｉｓｄｕｍｂ on twitter made my art !!!! <3
